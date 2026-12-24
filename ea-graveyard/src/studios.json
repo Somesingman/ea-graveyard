@@ -300,16 +300,16 @@
             "Midnight Star",
             "Battlefield Mobile"
         ]
-    }, {
-        "name": "Bioware",
-        "status": "declining",
+    },     {
+        "name": "BioWare",
+        "status": "closed",
         "ownedBy": "EA",
         "acquiredBy": "EA",
-        "description": "Canadian game developer that specializes in RPGs. Known for Baldur's Gate, Neverwinter Nights, Star Wars: Knights of the Old Republic, Jade Empire, Mass Effect series, and Dragon Age series. Has recently suffered layoffs.",
+        "description": "BioWare was a Canadian developer renowned for its story-driven RPGs, memorable characters and player choice. Its most celebrated titles included Baldur's Gate, Neverwinter Nights, Star Wars: Knights of the Old Republic, Jade Empire, Mass Effect and Dragon Age.",
         "dateFounded": "1995",
         "dateAcquired": "2007-10-11",
-        "dateClosed": null,
-        "link": "https://www.theverge.com/news/604549/bioware-layoffs-shifts-mass-effect",
+        "dateClosed": "2026-10-21",
+        "link": "https://www.investing.com/news/stock-market-news/ea-to-shutter-bioware-studio-cut-jobs-as-it-narrows-game-slate-4963824",
         "logo": "./logos/Bioware.svg",
         "searchTags": [
             "Bioware",
